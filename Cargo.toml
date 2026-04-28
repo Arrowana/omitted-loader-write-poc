@@ -1,0 +1,16 @@
+[workspace]
+members = [
+    "interface",
+    "programs/protocol",
+]
+resolver = "2"
+
+[workspace.package]
+edition = "2021"
+license = "MIT"
+publish = false
+
+[profile.release]
+opt-level = 0
+overflow-checks = true
+lto = false
